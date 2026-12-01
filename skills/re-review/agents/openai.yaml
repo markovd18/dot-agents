@@ -1,0 +1,3 @@
+interface:
+  display_name: "Re-review"
+  short_description: "Check which earlier review findings an MR has fixed"
